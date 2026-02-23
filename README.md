@@ -67,8 +67,8 @@ GitHub Copilot（以降、Copilot）がメッセージを生成する際、`copi
    - Copilot が**ステージ済みの差分**（`git diff --cached` 相当）を読み取り、`copilot-instructions.md` のフォーマット指示に従ってメッセージの下書きを生成します
 4. 生成された内容を確認・修正してコミット
 
-   > Note: VS Code の Source Control パネル上部にある ✨ ボタン。クリックするとステージ済みの差分をもとに Copilot がメッセージの下書きを生成します。
-   > ![VS Code Source Control パネルの ✨ ボタン](docs/images/vscode-source-control-generate.png)
+   Note: VS Code の Source Control パネル上部にある ✨ ボタン。クリックするとステージ済みの差分をもとに Copilot がメッセージの下書きを生成します。  
+   ![VS Code Source Control パネルの ✨ ボタン](docs/images/vscode-source-control-generate.png)
 
 ### ルート B：手書き（ターミナル）
 
